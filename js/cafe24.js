@@ -26,8 +26,8 @@
       note: NOTE,
       spec: [['길이', '117mm'], ['방식', '노크식'], ['볼펜 색', '7가지'], ['인쇄', '컬러 인쇄 · 한 줄 또는 두 줄'], ['인쇄 영역', '가로 46 × 세로 7mm']],
       photos: [
-        ['assets/products/minipen-wide.webp?v=7c', '미니 볼펜 7가지 색에 문구를 인쇄한 모습을 그린 그림', 1800, 760],
-        ['assets/products/minipen-zone.webp?v=7c','미니 볼펜 뒤쪽 몸통의 인쇄 영역에 문구가 들어간 모습을 그린 그림', 1800, 520],
+        ['assets/products/minipen-wide.webp?v=8', '미니 볼펜 7가지 색에 문구를 인쇄한 모습을 그린 그림', 1800, 760],
+        ['assets/products/minipen-zone.webp?v=8','미니 볼펜 뒤쪽 몸통의 인쇄 영역에 문구가 들어간 모습을 그린 그림', 1800, 520],
       ],
       editor: ['https://garam-wispro.github.io/pen-editor-2/', '미니 볼펜 직접 디자인하기 ▶'],
     },

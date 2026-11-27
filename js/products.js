@@ -24,7 +24,7 @@ window.PRODUCTS = [
     spec: '7가지 색 · 컬러 인쇄 · 길이 117mm',
     desc: '통통한 미니 볼펜에 교회 이름이나 말씀을 한 줄 또는 두 줄로 인쇄해요.',
     art: true,   // 사진이 아니라 그림
-    thumb: 'assets/products/minipen-square.webp?v=7c',   // 볼펜 에디터 2가 그린 그림(실물 사진이 생기면 바꾼다)
+    thumb: 'assets/products/minipen-square.webp?v=8',   // 볼펜 에디터 2가 그린 그림(실물 사진이 생기면 바꾼다)
     badge: '1개부터 제작',
     colors: ['#f1eee8', '#fbe097', '#bae9e7', '#83b9e4', '#c1b0e8', '#f3c1d1', '#fac193'],   // 실제 주문한 7색(볼펜 에디터 2와 같음)
     price: 400,   // 수량에 관계없이 개당 400원 (2026-11-18 대표 지정)
