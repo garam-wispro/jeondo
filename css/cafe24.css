@@ -324,7 +324,7 @@ body.jd-detail .jd .mp2-sec:first-child { padding-top: 40px; }
 body.jd-detail .jd .mp2-eye { display: inline-block; margin: 0 0 14px; padding: 6px 14px; border: 2px solid var(--line); border-radius: 999px; background: var(--panel); font: 600 14px/1.2 var(--f-body); color: var(--ink-2); }
 body.jd-detail .jd .mp2 h2 { margin: 0 0 12px; font: 32px/1.32 var(--f-head); font-weight: normal; color: var(--ink); letter-spacing: -.01em; word-break: keep-all; }
 body.jd-detail .jd .mp2-hero h2 { font-size: 38px; }
-body.jd-detail .jd .mp2-sub { margin: 0 0 6px; font: 500 16px/1.6 var(--f-body); color: var(--ink-2); word-break: keep-all; }
+body.jd-detail .jd .mp2-sub { margin: 0 0 6px; font: 500 17px/1.6 var(--f-body); color: var(--ink-2); word-break: keep-all; }
 body.jd-detail .jd .mp2-sub b { color: var(--red-d); font-weight: 800; }
 body.jd-detail .jd .mp2-price { margin: 6px 0 4px; font: 26px/1.2 var(--f-head); color: var(--ink); }
 body.jd-detail .jd .mp2-price b { font-weight: normal; font-size: 46px; color: var(--red-d); }
