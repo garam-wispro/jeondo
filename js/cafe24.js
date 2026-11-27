@@ -26,8 +26,9 @@
       note: NOTE,
       spec: [['길이', '117mm'], ['방식', '노크식'], ['볼펜 색', '7가지'], ['인쇄', '컬러 인쇄 · 한 줄 또는 두 줄'], ['인쇄 영역', '가로 46 × 세로 7mm']],
       photos: [
-        ['assets/products/minipen-wide.webp?v=8', '미니 볼펜 7가지 색에 문구를 인쇄한 모습을 그린 그림', 1800, 760],
-        ['assets/products/minipen-zone.webp?v=8','미니 볼펜 뒤쪽 몸통의 인쇄 영역에 문구가 들어간 모습을 그린 그림', 1800, 520],
+        ['assets/products/minipen/hero.webp?v=1', '파스텔 7가지 색 미니 볼펜에 말씀 문구가 인쇄된 모습', 1254, 1254],   // 사진은 ChatGPT 연출 이미지(실물 사진이 생기면 바꾼다)
+        ['assets/products/minipen/colors.webp?v=1', '화이트·옐로우·민트·블루·퍼플·핑크·오렌지 7가지 색 미니 볼펜', 1536, 1024],
+        ['assets/products/minipen/print.webp?v=1', '미니 볼펜에 인쇄된 글자를 가까이서 본 모습', 1536, 1024],
       ],
       editor: ['https://garam-wispro.github.io/pen-editor-2/', '미니 볼펜 직접 디자인하기 ▶'],
     },
