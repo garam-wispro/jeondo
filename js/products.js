@@ -23,7 +23,7 @@ window.PRODUCTS = [
     name: '말씀 미니 볼펜',
     spec: '7가지 색 · 컬러 인쇄 · 길이 117mm',
     desc: '통통한 미니 볼펜에 교회 이름이나 말씀을 한 줄 또는 두 줄로 인쇄해요.',
-    art: true,   // 사진이 아니라 그림
+    art: 'render',   // 실물 사진이 아니라 연출 이미지
     thumb: 'assets/products/minipen/hero.webp?v=1',   // ChatGPT 연출 이미지(실물 사진이 생기면 바꾼다)
     badge: '1개부터 제작',
     colors: ['#f1eee8', '#fbe097', '#bae9e7', '#83b9e4', '#c1b0e8', '#f3c1d1', '#fac193'],   // 실제 주문한 7색(볼펜 에디터 2와 같음)
