@@ -50,7 +50,7 @@ window.PRODUCTS = [
     spec: '바디 블랙·화이트 · 지름 39.8mm · 컬러 인쇄',
     desc: '교회 그림이나 말씀을 동그란 면 가득 컬러로 인쇄한 휴대폰 그립톡이에요.',
     art: 'render',   // 실제 그립톡 사진에 예시 도안을 합성한 연출 이미지
-    thumb: 'assets/products/griptok2/thumb.webp?v=1',
+    thumb: 'assets/products/griptok2/thumb.webp?v=2',
     badge: '1개부터 제작',
     colors: ['#1d1d1f', '#f7f6f4'],
     price: null,   // 가격 준비 중(2026-12-04 대표 지시 "가격은 올리지마")
