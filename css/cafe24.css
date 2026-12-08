@@ -349,6 +349,12 @@ body.jd-detail .jd .mp2-notice { text-align: left; }
 body.jd-detail .jd .mp2-notice h3 { margin: 0 0 12px; font: 20px/1.4 var(--f-head); font-weight: normal; color: var(--ink); text-align: center; }
 body.jd-detail .jd .mp2-notice ul { margin: 0; padding: 18px 22px 18px 38px; border: 2px dashed var(--line); border-radius: 18px; background: var(--panel); }
 body.jd-detail .jd .mp2-notice li { margin: 4px 0; font: 500 15px/1.65 var(--f-body); color: var(--ink-2); word-break: keep-all; }
+/* 그립톡 v2(.gt2): 인쇄 도안 예시 3개를 동그랗게 한 줄로 */
+body.jd-detail .jd .gt2-designs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 26px 0 0; padding: 0; list-style: none; }
+body.jd-detail .jd .gt2-designs li { margin: 0; font: 600 15px/1.4 var(--f-body); color: var(--ink); word-break: keep-all; }
+body.jd-detail .jd.mp2 .gt2-designs img { margin: 0 0 12px; border: 3px solid var(--line); border-radius: 50%; box-shadow: 0 5px 0 var(--line); background: #fff; }
+body.jd-detail .jd .gt2-note { margin: 14px 0 0; font: 500 13.5px/1.5 var(--f-body); color: var(--ink-3, #8a7a66); word-break: keep-all; }
+body.jd-detail .jd.gt2 .mp2-table + img { margin-top: 22px; }
 
 @media (max-width: 900px) {
   body.jd-detail .xans-product-detail .detailArea { grid-template-columns: 1fr; gap: 22px; }
@@ -360,6 +366,8 @@ body.jd-detail .jd .mp2-notice li { margin: 4px 0; font: 500 15px/1.65 var(--f-b
   body.jd-detail .jd .mp2-sub { font-size: 15px; }
   body.jd-detail .jd.mp2 img { border-radius: 16px; }
   body.jd-detail .jd .mp2-steps li { font-size: 13.5px; padding: 12px 4px; }
+  body.jd-detail .jd .gt2-designs { gap: 10px; }
+  body.jd-detail .jd .gt2-designs li { font-size: 12.5px; }
 }
 @media (max-width: 640px) {
   body.jd-detail .jd-pd-crumb,
