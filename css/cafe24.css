@@ -386,7 +386,7 @@ body.jd-detail .jd.gt3 .g3-eye { margin: 0 0 12px; font: 800 16px/1.3 var(--f-bo
 body.jd-detail .jd.gt3 h2 { margin: 0 0 14px; font: 800 34px/1.36 var(--f-body); color: #111; letter-spacing: -.02em; word-break: keep-all; }
 body.jd-detail .jd.gt3 .g3-hero h2 { font-size: 40px; }
 body.jd-detail .jd.gt3 .g3-sub { margin: 0; font: 500 18px/1.65 var(--f-body); color: #555; word-break: keep-all; }
-body.jd-detail .jd.gt3 .g3-sub b { color: var(--red-d); font-weight: 800; }
+body.jd-detail .jd.gt3 .g3-sub b, body.jd-detail .jd.gt3 .g3-sub strong { color: var(--red-d); font-weight: 800; }
 body.jd-detail .jd.gt3 .g3-sub small { font-size: 14px; color: #888; }
 body.jd-detail .jd.gt3 .g3-specs { display: flex; flex-wrap: wrap; justify-content: center; margin: 26px 0 0; padding: 0; list-style: none; font: 600 15px/1.4 var(--f-body); color: #333; }
 body.jd-detail .jd.gt3 .g3-specs li { padding: 2px 14px; }
@@ -412,11 +412,11 @@ body.jd-detail .jd.gt3 .g3-flow li + li::before { content: ""; position: absolut
 body.jd-detail .jd.gt3 .g3-flow-note { margin: 18px 0 0; font: 700 16px/1.4 var(--f-body); color: #333; }
 body.jd-detail .jd.gt3 .g3-order { margin: 0; padding: 0 28px; list-style: none; }
 body.jd-detail .jd.gt3 .g3-order > li { margin: 0 0 46px; font: 500 16px/1.5 var(--f-body); color: #555; }
-body.jd-detail .jd.gt3 .g3-order > li > b { display: block; width: 40px; height: 40px; margin: 0 auto 14px; border-radius: 50%; background: #222; color: #fff; font: 800 20px/40px var(--f-body); }
+body.jd-detail .jd.gt3 .g3-order > li > b, body.jd-detail .jd.gt3 .g3-order > li > :first-child { /* 카페24 에디터가 b를 strong으로 바꿈 */ display: block; width: 40px; height: 40px; margin: 0 auto 14px; border-radius: 50%; background: #222; color: #fff; font: 800 20px/40px var(--f-body); }
 body.jd-detail .jd.gt3 .g3-order > li > strong { display: block; font: 800 22px/1.4 var(--f-body); color: #111; word-break: keep-all; }
 body.jd-detail .jd.gt3 .g3-order > li > small { display: block; margin-top: 4px; font-size: 14px; color: #888; }
 body.jd-detail .jd.gt3 .g3-must { margin: 22px 0 0; font: 600 17px/1.55 var(--f-body); color: #333; }
-body.jd-detail .jd.gt3 .g3-must b { color: var(--red-d); font-weight: 800; }
+body.jd-detail .jd.gt3 .g3-must b, body.jd-detail .jd.gt3 .g3-must strong { color: var(--red-d); font-weight: 800; }
 body.jd-detail .jd.gt3 .g3-ch { display: flex; justify-content: center; gap: 46px; margin: 28px 0 0; }
 body.jd-detail .jd.gt3 .g3-ch > * { display: flex; flex-direction: column; align-items: center; width: 170px; color: #222; text-decoration: none; }
 body.jd-detail .jd.gt3 .g3-ch img { width: 96px; margin: 0 0 10px; }
