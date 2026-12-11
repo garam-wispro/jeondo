@@ -53,7 +53,9 @@ window.PRODUCTS = [
     thumb: 'assets/products/griptok3/thumb.webp?v=1',   // 2026-12-11 대표 지시 '썸네일 바꿔봐': 새 도안 '평안을 너에게' 검정 휴대폰 컷
     badge: '1개부터 제작',
     colors: ['#1d1d1f', '#f7f6f4'],
-    price: null,   // 가격 준비 중(2026-12-04 대표 지시 "가격은 올리지마")
+    price: 200,   // 개당 200원, 1개부터, 택배비 별도 (2026-12-12 대표 지시)
+    priceFlat: true,
+    priceNote: '1개부터 · 택배비 별도',
     // href 는 카페24 등록 뒤 cafe24/index.html 의 JEONDO_HREF 에 상품 번호로 넣는다(없으면 '준비 중' 안내)
   },
 ];
